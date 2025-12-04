@@ -6,7 +6,7 @@ And that is true, only... it's not as simple as it sounds.
 
 # 0. The initial idea
 To gather all of the dialogues, in both formats, I had a *very* hacky idea. I would play the game, screen record it, then on the video footage apply two functions:
-1. "watch" the video, checking for existance of static elements like the in-game HUD (like, health bar), the subtitles etc. to determine what scene that is
+1. "watch" the video, checking for existance of static elements like the in-game HUD like health bar, the subtitles etc. to determine what scene that is
 2. if the scene contains subtitles, then perform Optical Character Recognition (OCR) to transcribe the subtitles into a transcript.
 
 ... Yeah. You can see as many problems as you want in this, for example but not only:
