@@ -32,7 +32,7 @@ So... a hard work, but... necessary? I don't think there is just all the dialogu
 # 1. Web Scraping the Dialogues
 Yes, yes there are! Take a look at this [awesome website](https://www.dawnborn.com/game-transcripts/clair-obscur-expedition-33-game-transcript-all-dialogues/): it has all I need, and in a simple, fancy style! No dynamic loading of the page, no registration, no cookies, no nothing that would otherwise impede "simple, quick and traditional" web scraping!
 
-I got to work, and quickly but surely, all the dialogues were scraped! This was definetely the quickest and easiest part of the project, thanks to the source data being already neatly organized. I could quickly loop the pages, one for each chapter, get the chapter name, loop over the dialogues and assign an index to them too, then finally loop over the lines
+This was definetely the quickest and easiest part of the project, thanks to the source data being already neatly organized. I could loop the pages, one for each chapter, get the chapter name, loop over the dialogues and assign an index to them too, then finally loop over the lines
 
 | <img width="450" height="500" src="https://github.com/user-attachments/assets/c8cfa1b5-968a-48d7-9a8e-d785c797dba4" /> |
 |:--:|
@@ -62,8 +62,8 @@ Well, simply, I had *missed* those lines in  my playthrough. And surely I wasn't
 Well, keeping them all was not properly smart: since I am going to prompt a LLM with them, what if the model does not understand that a audio line might be missing, but the text line can be present? Will it know to skip over them?
 
 # 4. First model prompting
-I quickly sliced a short piece of footage, keeping only a few minutes of audio dialogues. I then prompted the model with both audio and text dialogues in OpenAI Playground and... yeah, as expected, the model evaluates the emotions of **all** lines, regardless of whether they are present in the audio or not.
+I quickly sliced a short piece of footage, keeping only a few minutes of audio dialogues. I then prompted the model with both audio and text dialogues in OpenAI Playground and... yeah, as expected, the model evaluates the emotions of **all** lines, regardless of whether they are present in the audio or not. No prompt engineering could make the model focus only on the audio and rely on the text just as reference.
 
-That's not ideal. And I don't want to keep estimates that the model made on text-only data, because I think it would be hard even for a human to read a line and guess its emotions. So, I needed to strip away all the lines that were not present in my gameplay.
+I didn't want to keep estimates that the model made on text-only data, because I thought it would be hard even for a human to read a line and guess its emotions.
 
-But how?
+So, I needed to strip away all the lines that were not present in my gameplay. But how?
