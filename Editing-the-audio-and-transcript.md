@@ -21,7 +21,7 @@ So, it was definetely not short, but less than I feared.
 # 3. Deleting excess lines from the transcript
 Now that I had found a way to identify the dialogues within the audio waveform, I needed to come up with an automated solution to delete all the lines that are "extra" in the transcript.
 
-The solution was identify a starting line and an end line, then all the lines in between would get deleted automatically. Naturally, this would need to be done more than once per each chapter.
+The solution was to identify a starting line and an end line, then all the lines in between would get deleted automatically. Naturally, this would need to be done more than once per each chapter.
 
 Thus, I manually wrote a quite simple [JSON file](https://github.com/DavMrc/ClairObscurSentimentAnalysis/blob/main/data/0_data_manip_cfg/edit_rules.json) with all the lines ranges to delete, for each chapter.
 
