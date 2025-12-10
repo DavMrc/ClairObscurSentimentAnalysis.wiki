@@ -1,1 +1,5 @@
-WIP
+You may have played the game, or know its story, and have noticed that some chapters have not been classified and thus, not included in the final output.
+
+The reason behind it is that during my play-through for the purpose of this project, **I have not gone through all the game areas**, especially not those that are not required to complete the main story, mostly due to me being worried of not having enough proof that the project would turn out to be successful.
+
+I plan on adding these chapters in a future release, although it will take me time to record new footage and go through all the steps required in order to complete the emotion classification, in particular those referring to the [**editing of audio**](https://github.com/DavMrc/ClairObscurSentimentAnalysis/wiki/2.-Editing-the-audio-and-transcript)
